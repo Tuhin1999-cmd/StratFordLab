@@ -5,6 +5,8 @@ class Program
     {
         int a = 5;
         int b = 5;
-        Console.WriteLine(a + b);  
+
+        int sum = a + b;
+        Console.WriteLine(sum);  
     }
 }
